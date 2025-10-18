@@ -1,0 +1,45 @@
+#### **Challenge Java - CRUD (Create, Read, Update & Delete):**
+
+##### Name: [...] *silahkan ganti ke nama kalian
+
+- Buatlah sebuah **CRUD** untuk menjadikan menu dengan object sesuai tema yang sudah ditentukan
+- Buat default data sebagai valuenya minimal 5 data
+- Buatlah tampilan list menu yang tampil di terminal semenarik mungkin
+- Screenshoot output running list menu dan tempatkan di **`Report Tugas`**
+
+---
+
+#### **Contoh Output Menu pada Terminal:**
+
+```
+Menu Perpustakaan:
+1. View Books
+2. Search by Id
+3. Add Books
+4. Update Books
+5. Delete Books
+6. Exit System
+```
+
+---
+
+#### **Structur Tugas:**
+
+```
+--| README.md
+--| bin
+--| lib
+--| src
+```
+
+---
+
+#### **References:**
+
+- [Learning Java - Notion](https://fuad-zein.notion.site/Learning-Java-2395348dad9480368c98dfe3b5f4ccf1?source=copy_link)
+
+---
+
+#### **Report Tugas:**
+
+- `buatlah di sini...`
