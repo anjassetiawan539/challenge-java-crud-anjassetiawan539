@@ -107,26 +107,12 @@ Copy code
 - **Git & GitHub**
 - **Command Prompt / Terminal**
 
----
+
 
 ## 🧾 Cuplikan Output Program
-
-### - Menu Utama:
-![alt text](asset/1.png)
-### - Lihat Menu:
-![alt text](asset/2.png)
-### - Cari Menu (by ID):
-![alt text](asset/3.png)
-### - Tambah Menu:
-![alt text](asset/4.png)
-### - Update Menu:
-![alt text](asset/5.png)
-### - Hapus Menu:
-![alt text](asset/6.png)
-### - Keluar
-![alt text](asset/7.png)
-
-
+![alt text](asset/image1.png)
+![alt text](asset/image2.png)
+![alt text](asset/image3.png)
 
 
 
