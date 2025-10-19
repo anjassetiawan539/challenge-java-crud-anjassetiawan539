@@ -42,5 +42,16 @@ Menu Perpustakaan:
 ---
 
 #### **Report Tugas:**
+# 🍽️ Sistem CRUD - Sistem Menu Restoran
 
-- `buatlah di sini...`
+### 👤 Nama:
+**Anjas Setiawan**
+
+---
+
+## 📘 Deskripsi Tugas
+
+Program ini dibuat untuk memenuhi tugas **Challenge Java - CRUD (Create, Read, Update & Delete)**.  
+Sistem ini merupakan implementasi sederhana dari pengelolaan **data menu restoran** menggunakan bahasa pemrograman **Java**.  
+
+Program ini dijalankan melalui **terminal (console)** dan menggunakan struktur proyek:
