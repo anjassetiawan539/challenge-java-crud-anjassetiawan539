@@ -1,7 +1,7 @@
 [![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/4ySOGXPQ)
 #### **Challenge Java - CRUD (Create, Read, Update & Delete):**
 
-##### Name: [...] *silahkan ganti ke nama kalian
+##### Name: [Anjas Setiawan] *silahkan ganti ke nama kalian
 
 - Buatlah sebuah **CRUD** untuk menjadikan menu dengan object sesuai tema yang sudah ditentukan
 - Buat default data sebagai valuenya minimal 5 data
