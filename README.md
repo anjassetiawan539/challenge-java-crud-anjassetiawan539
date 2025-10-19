@@ -122,9 +122,9 @@ Copy code
 ### - Update Menu:
 ![alt text](asset/5.png)
 ### - Hapus Menu:
-![alt text](asset/5.png)
+
 ### - Keluar
-![alt text](5.png)
+
 
 
 
