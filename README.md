@@ -85,10 +85,16 @@ Program ini dijalankan melalui **terminal (console)** dan menggunakan struktur p
 📁 challenge-java-crud-anjassetiawan539
 │
 ├── 📄 README.md
+
+
 ├── 📁 src
 │   └── Main.java
+
+
 ├── 📁 bin
 │   └── (file hasil compile)
+
+
 └── 📁 lib
     └── (kosong / untuk library eksternal jika diperlukan)
 
