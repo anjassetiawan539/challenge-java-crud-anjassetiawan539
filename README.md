@@ -124,7 +124,7 @@ Copy code
 ### - Hapus Menu:
 ![alt text](asset/5.png)
 ### - Keluar
-![alt text](image.png)
+![alt text](5.png)
 
 
 
