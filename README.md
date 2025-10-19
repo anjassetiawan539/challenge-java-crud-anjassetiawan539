@@ -44,8 +44,7 @@ Menu Perpustakaan:
 #### **Report Tugas:**
 # 🍽️ Sistem CRUD - Sistem Menu Restoran
 
-### 👤 Nama:
-**Anjas Setiawan**
+### 👤 Nama: **Anjas Setiawan**
 
 ---
 
