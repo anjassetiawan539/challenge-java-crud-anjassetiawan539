@@ -111,4 +111,13 @@ Copy code
 
 ## 🧾 Cuplikan Output Program
 
-### Menu Utama:
+### - Menu Utama:
+![alt text](asset/1.png)
+### - Lihat Menu:
+![alt text](asset/2.png)
+### - Cari Menu (by ID):
+![alt text](asset/3.png)
+
+
+
+
