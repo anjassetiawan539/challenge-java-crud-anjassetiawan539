@@ -70,26 +70,27 @@ Program ini dijalankan melalui **terminal (console)** dan menggunakan struktur p
 
 ## 🧩 Fitur Program
 
-1. **Lihat Menu** — Menampilkan seluruh daftar menu restoran.  
-2. **Cari Menu (by ID)** — Menampilkan data menu berdasarkan ID.  
-3. **Tambah Menu** — Menambahkan data baru.  
-4. **Update Menu** — Mengubah data menu berdasarkan ID.  
-5. **Hapus Menu** — Menghapus data dari daftar.  
+1. **Lihat Menu** — Menampilkan seluruh daftar menu restoran.
+2. **Cari Menu (by ID)** — Menampilkan data menu berdasarkan ID.
+3. **Tambah Menu** — Menambahkan data baru.
+4. **Update Menu** — Mengubah data menu berdasarkan ID.
+5. **Hapus Menu** — Menghapus data dari daftar.
 6. **Keluar** — Mengakhiri program.
 
 ---
 
+## 📂 Struktur Folder
 ## 📂 Struktur Folder
 
 📁 challenge-java-crud-anjassetiawan539
 │
 ├── 📄 README.md
 ├── 📁 src
-│ └── Main.java
+│   └── Main.java
 ├── 📁 bin
-│ └── (file hasil compile otomatis)
+│   └── (file hasil compile)
 └── 📁 lib
-└── (kosong / untuk library eksternal jika diperlukan)
+    └── (kosong / untuk library eksternal jika diperlukan)
 
 yaml
 Copy code
