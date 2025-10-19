@@ -117,6 +117,17 @@ Copy code
 ![alt text](asset/2.png)
 ### - Cari Menu (by ID):
 ![alt text](asset/3.png)
+### - Tambah Menu:
+![alt text](asset/4.png)
+### - Update Menu:
+![alt text](asset/5.png)
+### - Hapus Menu:
+![alt text](asset/5.png)
+### - Keluar
+![alt text](image.png)
+
+
+
 
 
 
