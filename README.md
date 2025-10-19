@@ -54,3 +54,56 @@ Program ini dibuat untuk memenuhi tugas **Challenge Java - CRUD (Create, Read, U
 Sistem ini merupakan implementasi sederhana dari pengelolaan **data menu restoran** menggunakan bahasa pemrograman **Java**.  
 
 Program ini dijalankan melalui **terminal (console)** dan menggunakan struktur proyek:
+--| README.md
+--| bin
+--| lib
+--| src
+
+## 🎯 Tujuan
+
+- Mengimplementasikan konsep dasar CRUD (Create, Read, Update, Delete).
+- Menyusun struktur folder proyek Java sesuai standar.
+- Membuat tampilan menu interaktif di terminal.
+- Menambahkan validasi input (kategori hanya “Makanan” atau “Minuman”).
+
+---
+
+## 🧩 Fitur Program
+
+1. **Lihat Menu** — Menampilkan seluruh daftar menu restoran.  
+2. **Cari Menu (by ID)** — Menampilkan data menu berdasarkan ID.  
+3. **Tambah Menu** — Menambahkan data baru.  
+4. **Update Menu** — Mengubah data menu berdasarkan ID.  
+5. **Hapus Menu** — Menghapus data dari daftar.  
+6. **Keluar** — Mengakhiri program.
+
+---
+
+## 📂 Struktur Folder
+
+📁 challenge-java-crud-anjassetiawan539
+│
+├── 📄 README.md
+├── 📁 src
+│ └── Main.java
+├── 📁 bin
+│ └── (file hasil compile otomatis)
+└── 📁 lib
+└── (kosong / untuk library eksternal jika diperlukan)
+
+yaml
+Copy code
+
+---
+
+## 💻 Bahasa & Tools
+- **Java 17**
+- **VS Code / IntelliJ IDEA**
+- **Git & GitHub**
+- **Command Prompt / Terminal**
+
+---
+
+## 🧾 Cuplikan Output Program
+
+### Menu Utama:
