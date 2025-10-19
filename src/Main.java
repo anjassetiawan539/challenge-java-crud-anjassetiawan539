@@ -60,7 +60,7 @@ public class Main {
                 case 3 -> tambahMenu();
                 case 4 -> updateMenu();
                 case 5 -> hapusMenu();
-                case 6 -> printFooter("Terima kasih sudah menggunakan sistem!");
+                case 6 -> printFooter("Terima kasih sudah menggunakan Sistem Menu Restoran!");
                 default -> System.out.println("Pilihan tidak valid!");
             }
         } while (pilih != 6);
